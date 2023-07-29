@@ -3,10 +3,15 @@
 1、MoreTextView :使用viewTreeObserver.addOnPreDrawListener监听实现 超过最大行数显示...全文
 
 2、ListMoreTextView :重写onMeasure（）方法 实现 超过最大行数显示...全文，支持链接的显示及交互
+[Android TextView限制最大行数且在最后显示...全文](https://juejin.cn/post/7037416456782348295)
 
 3、LinkTextView ：链接的显示和交互
 
-4、圆角 可以设置背景色、指定圆角、描边的宽度和颜色 4.1）RoundButton ：圆角TextView 4.2）RoundFrameLayout : 圆角帧布局 4.3）RoundLinearLayout：圆角线性布局 4.4）RoundConstraintLayout：圆角约束布局
+4、圆角 可以设置背景色、指定圆角、描边的宽度和颜色
+4.1 RoundButton ：圆角TextView 
+4.2 RoundFrameLayout : 圆角帧布局 
+4.3 RoundLinearLayout：圆角线性布局 
+4.4 RoundConstraintLayout：圆角约束布局
 
 5、agSpanText ：TextView tag 标签
 
